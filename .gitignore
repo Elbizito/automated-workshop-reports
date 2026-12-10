@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Dados e arquivos gerados
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.log
+temporarios/
+erros/
+perfil_dealer/
+screenshots/
+downloads/
+
+# Sistema operacional / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
